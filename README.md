@@ -1,5 +1,7 @@
 # STLINK-V3 MINIE UART
 
+*Rev 1: 2026-06-23 - 2026-06-25 | Rev 2: 2026-07-27 - 2026-07-27 | Rev 3: 2026-09-06 - 2026-09-06*
+
 UART adapter for the stlink v3 minie
 
 ## Top preview
